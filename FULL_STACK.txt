@@ -1,0 +1,220 @@
+
+🌐 Programming Languages (Core) /////////////////////
+
+1. HTML (Structure)
+
+2. CSS (Design)
+
+3. JavaScript (JS)
+
+4. TypeScript
+
+5. Python
+
+6. Java
+
+7. C / C++
+
+8. C# (.NET)
+
+9. PHP
+
+10. Ruby
+
+11. Go (Golang)
+
+12. Rust
+
+13. Kotlin
+
+14. Swift
+
+15. Dart
+
+16. R
+
+17. SQL (Structured Query Language)
+
+🎨 Frontend (UI) Frameworks & Libraries /////////////////////////
+ 
+                (🧩 JavaScript-based:)
+
+1. React.js ⚡ (Most Popular)
+
+2. Next.js (React-based full-stack framework)
+
+3. Vue.js
+
+4. Nuxt.js (Vue-based full-stack framework)
+
+5. Angular
+
+6. Svelte
+
+7. SolidJS
+
+8. Alpine.js
+
+                ( 🧱 CSS Frameworks: )
+
+1 Bootstrap
+
+2 Tailwind CSS
+
+3 Bulma
+
+4 Foundation
+
+5 Material UI (MUI)
+
+6 Ant Design
+
+7 Chakra UI
+
+              (🖼️ UI Animation & Styling Tools:)
+
+1. Framer Motion
+
+2. GSAP
+
+3. Animate.css
+
+4. SASS / SCSS / LESS
+
+⚙️ Backend Languages & Frameworks /////////////////////
+
+(🟢 JavaScript / TypeScript-based)
+
+1. Node.js (Runtime)
+
+2. Express.js (Most popular backend framework)
+
+3. NestJS (TypeScript + modular architecture)
+
+4. Fastify
+
+5. AdonisJS
+
+(🐍 Python Frameworks)
+
+1. Django
+
+2. Flask
+
+3. FastAPI
+
+(☕ Java Frameworks)
+
+1. Spring Boot
+
+2. Hibernate
+
+(🐘 PHP Frameworks)
+
+1. Laravel
+
+2. CodeIgniter
+
+3. Symfony
+
+(💎 Ruby Frameworks)
+
+1 Ruby on Rails
+
+(⚙️ C# (.NET))
+
+1. ASP.NET Core
+
+(🐹 Go Frameworks)
+
+1. Gin
+
+2. Fiber
+
+(🦀 Rust Frameworks)
+
+1. Rocket
+
+2. Actix    
+
+
+(🗃️ Databases) /////////////////////////////////
+
+🧾 SQL Databases (Relational)
+
+1. MySQL
+
+2. PostgreSQL
+
+3. SQLite
+
+4. MariaDB
+
+5. Microsoft SQL Server
+
+6. Oracle DB
+
+(📦 NoSQL Databases (Non-Relational))
+
+1. MongoDB
+
+2. CouchDB
+
+3. Cassandra
+
+4. Firebase Firestore
+
+5. DynamoDB
+
+6. Redis
+
+7. Neo4j (Graph-based)
+
+8. Elasticsearch (Search Engine + NoSQL)
+
+
+
+(☁️ Cloud Platforms (Hosting + Database Services))///////////////////////
+
+1. AWS (Amazon Web Services)
+
+2. Google Cloud
+
+3. Microsoft Azure
+
+4. Vercel (for frontend apps)
+
+5. Netlify
+
+6. Heroku
+
+7. Render
+
+8. DigitalOcean
+
+9. Railway
+
+10. Firebase
+
+11. Supabase
+
+12. PlanetScale
+
+13. MongoDB Atlas
+
+
+(🧰 DevOps & Tools) /////////////////////////////
+
+1. Git / GitHub / GitLab / Bitbucket
+
+2. Docker / Kubernetes
+
+3. CI/CD (Jenkins, GitHub Actions)
+
+4. Nginx / Apache
+
+5. Postman (API testing)
+
+6. Swagger / OpenAPI
+
+7. VS Code / IntelliJ / PyCharm
